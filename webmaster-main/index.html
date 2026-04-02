@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<div class="background">
+
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>TSA Webmaster 25-26</title>
+        <link rel="stylesheet" href="styles.css">
+        <link rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet"
+            href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@300..800&display=swap" rel="stylesheet">
+        <script src="script.js" defer></script>
+    </head>
+
+    <body>
+        <nav class="navbar">
+            <a href="index.html" class="logo">MCConnect</a>
+            <button class="navbar-toggle" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="navbar-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="volunteer.html">Volunteer</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="references.html">References</a></li>
+                <li><a href="register.html">Sign In</a></li>
+            </ul>
+        </nav>
+        <div class="overscroll-wrap">
+
+            <section class="hero">
+                <div class="hero-content">
+                    <h1>MCConnect</h1>
+                    <p>
+                        Discover local programs, nonprofits, events, and services
+                        that support your health, education, and well-being.
+                    </p>
+                    <a href="#search" class="btn">Start Exploring</a>
+                    <div class="arrowandtext">
+                        <p class="arrowtext">Learn More</p>
+                        <a href = "#mission" class= "scroll-arrow">&#8595;</a>
+                    </div>
+                </div>
+
+                <script>
+                    window.addEventListener("DOMContentLoaded", () => {
+                        document.querySelector('.hero-content').classList.add('show');
+                    });
+                </script>
+                
+            </section>
+            <section class="slogan-section">
+                <div class="slogan-container">
+                    <h2>One County, One Community, Endless Possibilities</h2>
+                </div>
+            </section>
+
+            <section id ="mission" class="mission-section">
+                <div class="mission-content">
+
+                    <!-- LEFT SIDE (Text) -->
+                    <div class="mission-text">
+                        <h2>Our Mission</h2>
+                        <p>
+                            MCConnect is dedicated to bringing people and communities together to form new connections, make a positive impact, and support organizations. We want to make it simple and easy to find and participate in local events. One connection at a time, we provide accessible resources to unite our county. 
+                        <div class="mcblurb-stats">
+                            <div class="stat">
+                                <div class="count">
+                                    <span class="number" data-count="50">33+</span>
+                                </div>
+                                <span class="label">Towns</span>
+                            </div>
+                            <div class="stat">
+                                <div class="count">
+                                    <span class="number" data-count="500">295,000+</span>
+                                </div>
+                                <span class="label">Acres of Land</span>
+                            </div>
+                            <div class="stat">
+                                <div class="count">
+                                    <span class="number" data-count="350">0</span>
+                                </div>
+                                <span class="label">Organizations</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- RIGHT SIDE (Image Card) -->
+                    <div class="mission-image">
+                        <img src="volunteers.jpg" alt="Community image">
+                    </div>
+
+                </div>
+            </section>
+
+
+
+
+        </div>
+        <!--dropdown
+       <div class="header" style="margin-top: 100px;">
+           <h1>Morris County Resource Hub</h1>
+           <div>
+               <div class="firstsection">
+                   <label for="town">Town: </label>
+                   <select class="towndropdown" id="town" name="town">
+                       <option value="town">Boonton</option>
+                       <option value="town">Butler</option>
+                       <option value="town">Chatham</option>
+                       <option value="town">Chester</option>
+                       <option value="town">Denville</option>
+                       <option value="town">Dover</option>
+                       <option value="town">East Hanover</option>
+                       <option value="town">Florham Park</option>
+                       <option value="town">Hanover </option>
+                       <option value="town">Harding</option>
+                       <option value="town">Jefferson Township</option>
+                       <option value="town">Kinnelon</option>
+                       <option value="town">Lincoln Park</option>
+                       <option value="town">Long Hill</option>
+                       <option value="town">Madison</option>
+                       <option value="town">Mendham</option>
+                       <option value="town">Mine Hill</option>
+                       <option value="town">Montville</option>
+                       <option value="town">Morris Plains</option>
+                       <option value="town">Morris Township</option>
+                       <option value="town">Morristown</option>
+                       <option value="town">Mount Arlington</option>
+                       <option value="town">Mount Olive</option>
+                       <option value="town">Mountain Lakes</option>
+                       <option value="town">Netcong</option>
+                       <option value="town">Parsippany-Troy Hills</option>
+                       <option value="town">Pequannock</option>
+                       <option value="town">Randolph</option>
+                       <option value="town">Riverdale</option>
+                       <option value="town">Rockaway</option>
+                       <option value="town">Roxbury</option>
+                       <option value="town">Victory Gardens</option>
+                       <option value="town">Washington Township</option>
+                       <option value="town">Wharton</option>
+                   </select>
+               </div>
+           </div>
+       </div>
+</div>
+-->
+        <div class="search-container" id="search">
+            <h2>Search Events</h2>
+            <form class="searchbox" action="#" method="GET">
+                <div class="form-row">
+                    <!-- LEFT SIDE -->
+                    <div class="form-left">
+                        <div>
+                            <label>Town:</label>
+                            <input type="text" id="inputTown" placeholder="Enter town">
+                        </div>
+                        <div>
+                            <label>Keywords:</label>
+                            <input type="text" id="inputKeyword" placeholder="Enter keywords">
+                        </div>
+                        <!-- <div>
+                            <label>Distance:</label>
+                            <select id="selectDistance">
+                                <option value="">Select miles</option>
+                                <option value="5">5 miles</option>
+                                <option value="10">10 miles</option>
+                                <option value="15">15 miles</option>
+                                <option value="20">20 miles</option>
+                            </select>
+                        </div> -->
+                    </div>
+
+                    <!-- RIGHT SIDE -->
+                    <div class="form-right">
+                        <label>Date Range:</label>
+                        <div class="date-range">
+                            <div>
+                                <label style="font-weight: normal;">From</label>
+                                <input type="date" id="from">
+                            </div>
+                            <div>
+                                <label style="font-weight: normal;">To</label>
+                                <input type="date" id="to">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button type ="button" id="submit">Search</button>
+            </form>
+        </div>
+        <div class ="allresults-section">
+            <div id="results"></div>
+        </div>
+        
+
+        <!-- FEATURED -->
+        <section class="section alt-bg featured-section">
+            <div class="container text-center">
+                <h4
+                    style="text-align: center; font-weight: bold; font-size: 2rem; padding-bottom: 20px; text-decoration-color: darkblue;">
+                    Featured Resources</h4>
+
+                <div class="card-grid">
+                    <div class="card">
+                        <div class="icon-placeholder">
+                            <i class="fa fa-cutlery"></i>
+                        </div>
+                        <h3>Food Assistance</h3>
+                        <p>Local food pantries and nutrition programs.</p>
+                    </div>
+
+
+                    <div class="card">
+                        <div class="icon-placeholder">
+                            <i class="fa fa-stethoscope"></i>
+                        </div>
+                        <h3>Health Services</h3>
+                        <p>Affordable clinics and wellness programs.</p>
+                    </div>
+
+
+                    <div class="card">
+                        <div class="icon-placeholder">
+                            <i class="fa fa-cutlery"></i>
+                        </div>
+                        <h3>Youth Programs</h3>
+                        <p>After-school and mentorship programs.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="palfundraiser">
+            <div class="palfundraisertext">
+                <h2>Grow it Green Winter Market</h2>
+                <p>Grow It Green Morristown hosts the Winter Market every Sunday from December through April at the
+                    Convent Train Station. Local farmers, food producers, and artisans come together to offer fresh
+                    produce, meats, eggs, baked goods, cheeses, prepared foods, and handcrafted items. The market
+                    fosters a welcoming community space where families and neighbors can shop local and support small
+                    businesses all winter long! </p>
+            </div>
+            <div class="cards-container">
+                <div class="cards">
+                    <img src="market.jpg" alt="Fundraiser Image" class="palfundraiserImg">
+                </div>
+            </div>
+        </div>
+        <div class="palfundraiser">
+            <div class="cards-container">
+                <div class="cards">
+                    <img src="writercircle.jpg" alt="Fundraiser Image" class="palfundraiserImg">
+                </div>
+            </div>
+            <div class="palfundraisertext">
+                <h2>Writer's Circle at Morris County Library</h2>
+                <p>For adults ages 18 and up. Want to get advice on your latest story or poem from other writers? Commit yourself to a writing schedule? Practice your craft through poetry and short story writing prompts and practice? Then come to our Writing Circle on April 1st, 2026 to have a fun experience, tips on writing, reading, editing, and revising your work. 
+                    
+                    Share your unpublished and unfinished story, short story, or poetry drafts in an intimate setting. Get and give feedback in a healthy facilitated environment. 
+                    
+                    Writers of all genres and styles, at all levels, are welcome to participate</p>
+            </div>
+        </div>
+
+        <div class="palfundraiser">
+            <div class="palfundraisertext">
+                <h2>Montville Township 4th of July Celebration</h2>
+                <p> The Annual Montville Township 4th of July Celebration 2025 is in the works! The 3 Day event runs from WED 6/24 – THU 6/25 – FRI – 6/26. With Rides, Car Show, Food, Live Music and Fireworks. It’s always an awesome time so mark your calendars.</p>
+
+
+            </div>
+            <div class="cards-container">
+                <div class="cards">
+                    <img src="firework.jpg" alt="Fundraiser Images" class="palfundraiserImg">
+                </div>
+            </div>
+        </div>
+
+        <footer class="footer">
+            <div class="f-container">
+
+                <div class ="footer-left">
+                    <div class="f-section mission">
+                        <h4>Our Mission</h4>
+                        <p>
+                            MCConnect believes in fostering connections in communities by providing resources to unite.   
+                        </p>
+                    </div>
+
+                    <div class="f-section">
+                        <h4>Quick links</h4>
+                        <ul>
+                            <li><a href="about.html">About Us</a></li>
+                            <li><a href="volunteer.html">Volunteer</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class ="f-section connect">
+                    <h4>Connect</h4>
+                    <ul>
+                        <li><a href="volunteer.html" class="button-link">Find an Event</a></li>
+                        <li>mcconnect@gmail.com</li>
+                        <li>+1 123-456-7890</li>
+                    </ul>
+                </div>
+                
+            </div>
+            <div class ="bottom-footer">
+                <p>© 2026 MCConnect. All rights reserved.</p>
+            </div>
+        </footer>
+
+        <script>
+
+            let eventsData = [];
+            console.log("Script running");
+            //get JSON
+            fetch("data.json")
+                .then(res => res.json())
+                .then(data => {
+                    eventsData = data;
+                    console.log("Loaded events: ", eventsData.length);
+                });
+            
+            document.getElementById("submit").addEventListener("click", () => {
+                const town= document.getElementById("inputTown").value.toLowerCase();
+                const keyword = document.getElementById("inputKeyword").value.toLowerCase();
+                const from = document.getElementById("from").value;
+                const to = document.getElementById("to").value;
+
+                const params= new URLSearchParams({town, keyword, from, to});
+                window.location.href = "results.html?" + params.toString();
+            });
+
+        </script>
+    </body>
+
+</html>
